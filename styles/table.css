@@ -1,0 +1,106 @@
+
+.data-table-container {
+  background: white;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.table-controls {
+  padding: 1rem;
+  background: #fafafa;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search-box input {
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  width: 300px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-box input:focus { border-color: var(--accent); }
+
+.results-count { font-size: 0.85rem; color: var(--text-muted); font-weight: 600; }
+
+.table-wrapper {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.custom-table th {
+  position: sticky;
+  top: 0;
+  background: #f8f9fa;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border-bottom: 2px solid var(--border);
+  cursor: pointer;
+  z-index: 10;
+}
+
+.custom-table th:hover { background: #f0f0f0; }
+
+.custom-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 0.9rem;
+}
+
+.custom-table tr:hover { background-color: #f9fbff; cursor: pointer; }
+.custom-table tr.row-selected { background-color: #ebf5ff; border-left: 4px solid var(--accent); }
+
+.project-name { font-weight: 600; color: #2c3e50; }
+.project-id { font-size: 0.7rem; color: var(--text-muted); font-family: monospace; }
+.coords { color: var(--text-muted); font-size: 0.8rem; }
+
+.status-badge {
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.status-active { background: #e8f8f0; color: #2ecc71; }
+.status-inactive { background: #fdeaea; color: #e74c3c; }
+.status-pending { background: #fff8e1; color: #f39c12; }
+
+.table-pagination {
+  padding: 0.75rem 1rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+}
+
+.table-pagination button {
+  padding: 0.4rem 1rem;
+  border: 1px solid var(--border);
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.table-pagination button:disabled { opacity: 0.5; cursor: not-allowed; }
+.table-pagination span { font-size: 0.8rem; color: var(--text-muted); }

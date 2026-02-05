@@ -1,0 +1,17 @@
+
+.map-view-container {
+  height: 100%;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.marker-highlight-pulse {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { stroke-width: 2; opacity: 1; r: 8; }
+  100% { stroke-width: 8; opacity: 0; r: 16; }
+}
